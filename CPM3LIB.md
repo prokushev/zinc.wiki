@@ -3,8 +3,8 @@ Routines in CPM3LIB (req. SYSLIB):
 # PIPEMGR routines
 
 * [[C3PMPA]]
-   PMEPG   Output character in A, using C3POUT or stderr
-   PMOPG   Output character in A, using C3POUT or stdout
+** [[PMEPG]]   Output character in A, using C3POUT or stderr
+** [[PMOPG]]   Output character in A, using C3POUT or stdout
 * [[C3PMPR]]
    PMEPR   Like PRINT, but to the PIPEMGR "stderr" pipe 
    PMOPR   Like PRINT, but to the PIPEMGR "stdout" pipe
