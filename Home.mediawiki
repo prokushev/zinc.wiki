@@ -1,1 +1,5 @@
-[[C3LIB]]
+[[SYSLIB]]
+[[CPM3LIB]]
+[[CFCB]]
+[[STRLIB]]
+[[NETLIB]]
