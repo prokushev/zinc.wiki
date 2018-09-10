@@ -6,11 +6,11 @@ Routines in CPM3LIB (req. SYSLIB):
 ** [[PMEPG]]   Output character in A, using C3POUT or stderr
 ** [[PMOPG]]   Output character in A, using C3POUT or stdout
 * [[C3PMPR]]
-   PMEPR   Like PRINT, but to the PIPEMGR "stderr" pipe 
-   PMOPR   Like PRINT, but to the PIPEMGR "stdout" pipe
+** [[PMEPR]]   Like PRINT, but to the PIPEMGR "stderr" pipe 
+** [[PMOPR]]   Like PRINT, but to the PIPEMGR "stdout" pipe
 * [[C3PMST]]
-   PMESTR  Like PSTR, but to the PIPEMGR "stderr" pipe
-   PMPSTR  Like PSTR, but to the PIPEMGR "stdout" pipe
+** [[PMESTR]]  Like PSTR, but to the PIPEMGR "stderr" pipe
+** [[PMPSTR]]  Like PSTR, but to the PIPEMGR "stdout" pipe
 
  These routines will output to the screen if PIPEMGR is not present. The
 "low-level" routines below will not; they will simply swallow the character.
