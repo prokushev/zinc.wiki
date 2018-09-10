@@ -1,33 +1,33 @@
 Routines in CPM3LIB (req. SYSLIB):
 
-PIPEMGR routines
-================
-C3PMPA
+# PIPEMGR routines
+
+* [[C3PMPA]]
    PMEPG   Output character in A, using C3POUT or stderr
    PMOPG   Output character in A, using C3POUT or stdout
-C3PMPR
+* [[C3PMPR]]
    PMEPR   Like PRINT, but to the PIPEMGR "stderr" pipe 
    PMOPR   Like PRINT, but to the PIPEMGR "stdout" pipe
-C3PMST
+* [[C3PMST]]
    PMESTR  Like PSTR, but to the PIPEMGR "stderr" pipe
    PMPSTR  Like PSTR, but to the PIPEMGR "stdout" pipe
 
  These routines will output to the screen if PIPEMGR is not present. The
 "low-level" routines below will not; they will simply swallow the character.
 
-C3PMIN
+* [[C3PMIN]]
    C3PM00  Initialise PIPEMGR. All registers preserved.
-C3PMI
+* [[C3PMI]]
    C3PINP  Return HL = result of reading from PIPEMGR stdin pipe.
-C3PMOU
+* [[C3PMOU]]
    C3PCHR  Output byte in A to PIPEMGR stdout pipe.
-C3PMER
+* [[C3PMER]]
    C3PERR  Output byte in A to PIPEMGR stderr pipe.
-C3PMST
+* [[C3PMST]]
    C3PSTA  Get PIPEMGR status in A.
-C3PMVE
+* [[C3PMVE]]
    C3PVER  Get PIPEMGR version in HL.
-C3PMPB
+* [[C3PMPB]]
    C3@PFL  PIPEMGR flag. 0 if PIPEMGR is absent, 1 if present.
    C3@PPB  RSX parameter block for PIPEMGR calls.
    C3@PPN  8 bytes reading 'PIPEMGR '
