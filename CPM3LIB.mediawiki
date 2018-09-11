@@ -1,4 +1,4 @@
-Routines in CPM3LIB (req. SYSLIB):
+Routines in CPM3LIB (req. [[SYSLIB]]):
 
 # PIPEMGR routines
 
