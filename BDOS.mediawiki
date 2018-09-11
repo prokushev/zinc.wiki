@@ -21,29 +21,158 @@
 | none
 | none
 |-
-  1  X X X Console Input                none           A = char
-  2  X X X Console Output               E = char       none
-  3  X X - Auxiliary Input              none           A = char
-  3  - - X Raw Console Input            none           A = char
-  4  X X - Auxiliary Output             E = char       none
-  4  - - X Raw Console Output           E = char       none
-  5  X X X List Output                  E = char       none
-  6  X X X Direct Console I/O           E = 0FFH/      A = char/
-                                            0FEH/          status/
-                                            0FDH/          none
-                                            char
-  7  X - - Get I/O Byte                 none           A = IOBYTE
-  7  - X - Auxiliary Input Status       none           A = 00/0FFH
-  8  X - - Set I/O Byte                 E = IOBYTE     none
-  8  - X - Auxiliary Output Status      none           A = 00/0FFH
-  9  X X X Print String                 DE = .String   none
- 10  X X X Read Console Buffer          DE = .Buffer   Characters in
-                                                           buffer
- 11  X X X Get Console Status           none           A = 00/01
- 12  X X X Return Version Number        none           HL = Version
- 13  X X X Reset Disk System            none           see def
- 14  X X X Select Disk                  E = Disk Number see def
- 15  X X X Open File                    DE = .FCB      A = Dir Code
+| 1
+| X
+| X
+| X
+| Console Input
+| none
+| A = char
+|-
+| 2
+| X
+| X
+| X
+| Console Output
+| E = char
+| none
+|-
+| 3
+| X
+| X
+| -
+| Auxiliary Input
+| none
+| A = char
+|-
+| 3
+| -
+| -
+| X
+| Raw Console Input
+| none
+| A = char
+|-
+| 4
+| X
+| X
+| -
+| Auxiliary Output
+| E = char
+| none
+|-
+| 4
+| -
+| -
+| X
+| Raw Console Output
+| E = char
+| none
+|-
+| 5
+| X
+| X
+| X
+| List Output
+| E = char
+| none
+|-
+| 6
+| X
+| X
+| X
+| Direct Console I/O
+| E = 0FFH/0FEH/0FDH/char
+| A = char/status/none
+|-
+| 7
+| X
+| -
+| -
+| Get I/O Byte
+| none
+| A = IOBYTE
+|-
+| 7
+| -
+| X
+| -
+| Auxiliary Input Status
+| none
+| A = 00/0FFH
+|-
+| 8
+| X
+| -
+| -
+| Set I/O Byte
+| E = IOBYTE
+| none
+|-
+| 8
+| -
+| X
+| -
+| Auxiliary Output Status
+| none
+| A = 00/0FFH
+|-
+| 9
+| X
+| X
+| X
+| Print String
+| DE = .String
+| none
+|-
+| 10
+| X
+| X
+| X
+| Read Console Buffer
+| DE = .Buffer
+| Characters in buffer
+|-
+| 11
+| X
+| X
+| X
+| Get Console Status
+| none
+| A = 00/01
+|-
+| 12
+| X
+| X
+| X
+| Return Version Number
+| none
+| HL = Version
+|-
+| 13
+| X
+| X
+| X
+| Reset Disk System
+| none
+| see def
+|-
+| 14
+| X
+| X
+| X
+| Select Disk
+| E = Disk Number
+| see def
+|-
+| 15
+| X
+| X
+| X
+| Open File
+| DE = .FCB
+| A = Dir Code
+|-
  16  X X X Close File                   DE = .FCB      A = Dir Code
  17  X X X Search for First             DE = .FCB      A = Dir Code
  18  X X X Search for Next              none           A = Dir Code
