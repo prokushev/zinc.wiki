@@ -28,6 +28,10 @@ None
 This routine provides the user with a direct interface into the CP/M BIOS.  It is called with the A Reg containing the BIOS function number. No registers are preserved by this routine.  The contents of HL, DE, and BC are passed to the BIOS unchanged.
 
 {|
+! Name
+! Offset
+! Description
+! CP/M version
 | BOOT | -3 | Cold start routine | 1 
 |-
 | WBOOT | 0 | Warm boot - reload command processor | 1 
