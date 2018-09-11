@@ -219,211 +219,211 @@
 * [[SMTH03]]       Externals:
                  Publics:
                       ROTLH
-SMTH02.MAC       Externals:
+* [[SMTH02.MAC       Externals:
                  Publics:
                       SUBHD
-SMTH01.MAC       Externals:
+* [[SMTH01.MAC       Externals:
                  Publics:
                       ADDHD
-SMOVE.MAC        Externals:
+* [[SMOVE.MAC        Externals:
                  Publics:
                       MOVEBC
                       MOVEB
                       HMOVBC
                       HMOVB
-SMHLFDC.MAC      Externals:
+* [[SMHLFDC.MAC      Externals:
                  Publics:
                       MHLFDC
-SMHL5DC.MAC      Externals:
+* [[SMHL5DC.MAC      Externals:
                  Publics:
                       MHLDC
                       MHL5DC
-SMHL4HC.MAC      Externals:
+* [[SMHL4HC.MAC      Externals:
                       MA2HC
                  Publics:
                       MHL4HC
-SMFN3.MAC        Externals:
+* [[SMFN3.MAC        Externals:
                  Publics:
                       MFN3
-SMFN2.MAC        Externals:
+* [[SMFN2.MAC        Externals:
                  Publics:
                       MFN2
-SMFN1.MAC        Externals:
+* [[SMFN1.MAC        Externals:
                  Publics:
                       MFN1
-SMAFDC.MAC       Externals:
+* [[SMAFDC.MAC       Externals:
                  Publics:
                       MAFDC
-SMADC.MAC        Externals:
+* [[SMADC.MAC        Externals:
                  Publics:
                       MADC
                       MA3DC
-SMA2HC.MAC       Externals:
+* [[SMA2HC.MAC       Externals:
                       EN
                  Publics:
                       MA2HC
-SLUREAD.MAC      Externals:
+* [[SLUREAD.MAC      Externals:
                       R$READ
                  Publics:
                       LUREAD
-SLUOPEN.MAC      Externals:
+* [[SLUOPEN.MAC      Externals:
                       R$READ
                       F$OPEN
-Љ                 Publics:
+                 Publics:
                       LUOPEN
-SLUINIT.MAC      Externals:
+* [[SLUINIT.MAC      Externals:
                       INITFCB
                       F$READ
                       F$OPEN
                  Publics:
                       LUINIT
-SLUDIR.MAC       Externals:
+* [[SLUDIR.MAC       Externals:
                       R$READ
                       F$OPEN
                  Publics:
                       LUDIR
-SLUCLOSE.MAC     Externals:
+* [[SLUCLOSE.MAC     Externals:
                  Publics:
                       LUCLOSE
-SLPSTR.MAC       Externals:
+* [[SLPSTR.MAC       Externals:
                       LOUT
                       CLOUT
                  Publics:
                       LPSTR
-SLPRINT.MAC      Externals:
+* [[SLPRINT.MAC      Externals:
                       LPSTR
                  Publics:
                       LPRINT
-SLOUT.MAC        Externals:
+* [[SLOUT.MAC        Externals:
                  Publics:
                       LOUT
-SLHLFDC.MAC      Externals:
+* [[SLHLFDC.MAC      Externals:
                       LOUT
                  Publics:
                       LHLFDC
-SLHL5DC.MAC      Externals:
+* [[SLHL5DC.MAC      Externals:
                       LOUT
                  Publics:
                       LHLDC
                       LHL5DC
-SLHL4HC.MAC      Externals:
+* [[SLHL4HC.MAC      Externals:
                       LA2HC
                  Publics:
                       LHL4HC
-SLFN3.MAC        Externals:
+* [[SLFN3.MAC        Externals:
                       LOUT
                  Publics:
                       LFN3
-SLFN2.MAC        Externals:
+* [[SLFN2.MAC        Externals:
                       LOUT
                  Publics:
                       LFN2
-SLFN1.MAC        Externals:
+* [[SLFN1.MAC        Externals:
                       LOUT
                  Publics:
                       LFN1
-SLCRLF.MAC       Externals:
+* [[SLCRLF.MAC       Externals:
                       LOUT
                  Publics:
                       LCRLF
-SLAFDC.MAC       Externals:
+* [[SLAFDC.MAC       Externals:
                       LOUT
                  Publics:
                       LAFDC
-SLADC.MAC        Externals:
+* [[SLADC.MAC        Externals:
                       LOUT
                  Publics:
                       LADC
                       LA3DC
-SLA2HC.MAC       Externals:
+* [[SLA2HC.MAC       Externals:
                       LOUT
-Љ                 Publics:
+                 Publics:
                       LA2HC
-SISSP.MAC        Externals:
+* [[SISSP.MAC        Externals:
                  Publics:
                       ISSP
-SISPUN.MAC       Externals:
+* [[SISPUN.MAC       Externals:
                  Publics:
                       ISPUN
-SISPRINT.MAC     Externals:
+* [[SISPRINT.MAC     Externals:
                  Publics:
                       ISPRINT
-SISHEX.MAC       Externals:
+* [[SISHEX.MAC       Externals:
                       CAPS
                       ISDIGIT
                  Publics:
                       ISHEX
-SISGRAPH.MAC     Externals:
+* [[SISGRAPH.MAC     Externals:
                  Publics:
                       ISGRAPH
-SISDIGIT.MAC     Externals:
+* [[SISDIGIT.MAC     Externals:
                  Publics:
                       ISDIGIT
-SISCTRL.MAC      Externals:
+* [[SISCTRL.MAC      Externals:
                  Publics:
                       ISCTRL
-SISALPHA.MAC     Externals:
+* [[SISALPHA.MAC     Externals:
                       CAPS
                  Publics:
                       ISALPHA
-SISALNUM.MAC     Externals:
+* [[SISALNUM.MAC     Externals:
                       ISALPHA
                       ISDIGIT
                  Publics:
                       ISALNUM
-SINSTR.MAC       Externals:
+* [[SINSTR.MAC       Externals:
                  Publics:
                       INSTR
-SINLINE.MAC      Externals:
+* [[SINLINE.MAC      Externals:
                       CRLF
                       COUT
                       CIN
                       CCOUT
                  Publics:
                       INLINE
-SINITFCB.MAC     Externals:
+* [[SINITFCB.MAC     Externals:
                       FILLB
                  Publics:
                       INITFCB
-SHIF2.MAC        Externals:
+* [[SHIF2.MAC        Externals:
                  Publics:
                       HIF2
-SHIF1.MAC        Externals:
+* [[SHIF1.MAC        Externals:
                  Publics:
                       HIF1
-SHGO2.MAC        Externals:
+* [[SHGO2.MAC        Externals:
                  Publics:
                       HGOTO2
-SHGO1.MAC        Externals:
+* [[SHGO1.MAC        Externals:
                  Publics:
                       HGOTO1
-SHDR.MAC         Externals:
+* [[SHDR.MAC         Externals:
                  Publics:
-SHCAS3.MAC       Externals:
+* [[SHCAS3.MAC       Externals:
                  Publics:
                       HCASE3
-SHCAS2.MAC       Externals:
+* [[SHCAS2.MAC       Externals:
                  Publics:
                       HCASE2
-ЉSHCAS1.MAC       Externals:
+* [[ЉSHCAS1.MAC       Externals:
                  Publics:
                       HCASE1
-SGUA.MAC         Externals:
+* [[SGUA.MAC         Externals:
                  Publics:
                       GUA
-SGRR1.MAC        Externals:
+* [[SGRR1.MAC        Externals:
                  Publics:
                       GETFS1
                       GETRR1
-SGRR.MAC         Externals:
+* [[SGRR.MAC         Externals:
                  Publics:
                       GETFS
                       GETRR
-SGFA.MAC         Externals:
+* [[SGFA.MAC         Externals:
                       INITFCB
                  Publics:
                       GFA
-SFYIO.MAC        Externals:
+* [[SFYIO.MAC        Externals:
                       SHFTLH
                       SHFTRH
                       F$CLOSE
@@ -438,7 +438,7 @@ SFYIO.MAC        Externals:
                       FYI$CLOSE
                       FY$GET
                       FYI$OPEN
-SFXIO.MAC        Externals:
+* [[SFXIO.MAC        Externals:
                       SHFTLH
                       SHFTRH
                       F$CLOSE
@@ -452,60 +452,60 @@ SFXIO.MAC        Externals:
                       FXI$CLOSE
                       FX$GET
                       FXI$OPEN
-SFWRITE.MAC      Externals:
+* [[SFWRITE.MAC      Externals:
                       BDOS
                  Publics:
                       F$WRITE
-SFSIZE.MAC       Externals:
+* [[SFSIZE.MAC       Externals:
                       SHFTRH
                       BDOS
                       INITFCB
                       MOVEB
                  Publics:
                       F$SIZE
-SFRENAME.MAC     Externals:
+* [[SFRENAME.MAC     Externals:
                       MOVEB
                       FILLB
                       BDOS
                  Publics:
                       F$RENAME
-SFREAD.MAC       Externals:
+* [[SFREAD.MAC       Externals:
                       BDOS
                  Publics:
                       F$READ
-ЉSFOPEN.MAC       Externals:
+* [[SFOPEN.MAC       Externals:
                       BDOS
                  Publics:
                       F$OPEN
                       F$MOPEN
-SFNAME.MAC       Externals:
+* [[SFNAME.MAC       Externals:
                       CAPS
                  Publics:
                       FNAME
-SFMAKE.MAC       Externals:
+* [[SFMAKE.MAC       Externals:
                       F$DELETE
                       BDOS
                  Publics:
                       F$MAKE
-SFILL.MAC        Externals:
+* [[SFILL.MAC        Externals:
                  Publics:
                       HFILBC
                       HFILB
                       FILLBC
                       FILLB
-SFEXIST.MAC      Externals:
+* [[SFEXIST.MAC      Externals:
                       BDOS
                  Publics:
                       F$EXIST
-SFDELETE.MAC     Externals:
+* [[SFDELETE.MAC     Externals:
                       BDOS
                  Publics:
                       F$DELETE
-SFCLOSE.MAC      Externals:
+* [[SFCLOSE.MAC      Externals:
                       BDOS
                  Publics:
                       F$CLOSE
-SFILEIO.MAC      Externals:
+* [[SFILEIO.MAC      Externals:
                       HMOVB
                       INITFCB
                       F$MOPEN
@@ -517,50 +517,50 @@ SFILEIO.MAC      Externals:
                       FI$CLOSE
                       F$GET
                       FI$OPEN
-SFAPPEND.MAC     Externals:
+* [[SFAPPEND.MAC     Externals:
                       INITFCB
                  Publics:
                       F$APPEND
                       F$APPL
-SEVAL4.MAC       Externals:
+* [[SEVAL4.MAC       Externals:
                  Publics:
                       EVAL2
-SEVAL3.MAC       Externals:
+* [[SEVAL3.MAC       Externals:
                  Publics:
                       EVAL8
-SEVAL2.MAC       Externals:
+* [[SEVAL2.MAC       Externals:
                       CAPS
                  Publics:
                       EVAL16
-SEVAL1.MAC       Externals:
+* [[SEVAL1.MAC       Externals:
                  Publics:
                       EVAL10
-SEVAL.MAC        Externals:
+* [[SEVAL.MAC        Externals:
                       EVAL2
                       EVAL8
                       EVAL10
                       EVAL16
                       CAPS
-Љ                 Publics:
+                 Publics:
                       EVAL
-SEPSTR.MAC       Externals:
+* [[SEPSTR.MAC       Externals:
                       COUT
                  Publics:
                       EPSTR
-SEPRINT.MAC      Externals:
+* [[SEPRINT.MAC      Externals:
                       EPSTR
                  Publics:
                       EPRINT
-SEN.MAC          Externals:
+* [[SEN.MAC          Externals:
                  Publics:
                       EN
-SDIRQS.MAC       Externals:
+* [[SDIRQS.MAC       Externals:
                  Publics:
                       DIRQS
-SDIRQ.MAC        Externals:
+* [[SDIRQ.MAC        Externals:
                  Publics:
                       DIRQ
-SDIRBF.MAC       Externals:
+* [[SDIRBF.MAC       Externals:
                  Publics:
                       DIRBUF
                       ORDER
@@ -569,7 +569,7 @@ SDIRBF.MAC       Externals:
                       BLKMAX
                       BLKMSK
                       BLKSHF
-SDIR10.MAC       Externals:
+* [[SDIR10.MAC       Externals:
                       SELFLG
                       DIRBUF
                       ORDER
@@ -580,7 +580,7 @@ SDIR10.MAC       Externals:
                  Publics:
                       SDFCHK
                       SDMOVE
-SDIR09.MAC       Externals:
+* [[SDIR09.MAC       Externals:
                       SELFLG
                       DIRBUF
                       ORDER
@@ -591,7 +591,7 @@ SDIR09.MAC       Externals:
                       SDMOVE
                  Publics:
                       DIRPACK
-SDIR08.MAC       Externals:
+* [[SDIR08.MAC       Externals:
                       SELFLG
                       DIRBUF
                       ORDER
@@ -603,18 +603,18 @@ SDIR08.MAC       Externals:
                       DIRPACK
                  Publics:
                       DIRNPACK
-SDIR07.MAC       Externals:
+* [[SDIR07.MAC       Externals:
                       SELFLG
                       DIRBUF
                       ORDER
                       DIRMAX
                       BLKMAX
-Љ                      BLKMSK
+                      BLKMSK
                       BLKSHF
                       SDFCHK
                  Publics:
                       DIRSEL
-SDIR06.MAC       Externals:
+* [[SDIR06.MAC       Externals:
                       SELFLG
                       DIRBUF
                       ORDER
@@ -626,7 +626,7 @@ SDIR06.MAC       Externals:
                       SDMOVE
                  Publics:
                       DIRALPHA
-SDIR05.MAC       Externals:
+* [[SDIR05.MAC       Externals:
                       SELFLG
                       DIRBUF
                       ORDER
@@ -638,7 +638,7 @@ SDIR05.MAC       Externals:
                  Publics:
                       DIRSLOAD
                       DIRLOAD
-SDIR04.MAC       Externals:
+* [[SDIR04.MAC       Externals:
                       SELFLG
                       DIRBUF
                       ORDER
@@ -648,7 +648,7 @@ SDIR04.MAC       Externals:
                       BLKSHF
                  Publics:
                       FSIZE
-SDIR03.MAC       Externals:
+* [[SDIR03.MAC       Externals:
                       SELFLG
                       DIRBUF
                       ORDER
@@ -658,7 +658,7 @@ SDIR03.MAC       Externals:
                       BLKSHF
                  Publics:
                       DFREE
-SDIR02.MAC       Externals:
+* [[SDIR02.MAC       Externals:
                       SELFLG
                       DIRBUF
                       ORDER
@@ -668,7 +668,7 @@ SDIR02.MAC       Externals:
                       BLKSHF
                  Publics:
                       DPARAMS
-SDIR01.MAC       Externals:
+* [[SDIR01.MAC       Externals:
                       SELFLG
                       DIRBUF
                       ORDER
@@ -677,9 +677,9 @@ SDIR01.MAC       Externals:
                       BLKMSK
                       BLKSHF
                       DPARAMS
-Љ                 Publics:
+                 Publics:
                       DBUFFER
-SDIR00.MAC       Externals:
+* [[SDIR00.MAC       Externals:
                       SELFLG
                       DIRBUF
                       ORDER
@@ -694,7 +694,7 @@ SDIR00.MAC       Externals:
                       DBUFFER
                  Publics:
                       DIRFS
-SDIR.MAC         Externals:
+* [[SDIR.MAC         Externals:
                       SELFLG
                       DIRBUF
                       ORDER
@@ -709,148 +709,148 @@ SDIR.MAC         Externals:
                       DBUFFER
                  Publics:
                       DIRF
-SDGO2.MAC        Externals:
+* [[SDGO2.MAC        Externals:
                  Publics:
                       DGOTO2
-SDGO1.MAC        Externals:
+* [[SDGO1.MAC        Externals:
                  Publics:
                       DGOTO1
-SCST.MAC         Externals:
+* [[SCST.MAC         Externals:
                  Publics:
                       CST
-SCRLF.MAC        Externals:
+* [[SCRLF.MAC        Externals:
                       COUT
                  Publics:
                       CRLF
-SCRC2.MAC        Externals:
+* [[SCRC2.MAC        Externals:
                  Publics:
                       CRC2UPD
                       CRC2DONE
                       CRC2CLR
-SCRC1.MAC        Externals:
+* [[SCRC1.MAC        Externals:
                  Publics:
                       CRC1UPD
                       CRC1DONE
                       CRC1CLR
-SCRC.MAC         Externals:
+* [[SCRC.MAC         Externals:
                  Publics:
                       CRCUPD
                       CRCDONE
                       CRCCLR
-SCPOUT.MAC       Externals:
+* [[SCPOUT.MAC       Externals:
                       POUT
                  Publics:
                       CPOUT
-SCOUT.MAC        Externals:
+* [[SCOUT.MAC        Externals:
                  Publics:
                       COUT
-SCONDIN.MAC      Externals:
-Љ                      CIN
+* [[SCONDIN.MAC      Externals:
+                      CIN
                       CST
                  Publics:
                       CONDIN
-SCOMPHD.MAC      Externals:
+* [[SCOMPHD.MAC      Externals:
                  Publics:
                       COMPHD
-SCOMP.MAC        Externals:
+* [[SCOMP.MAC        Externals:
                  Publics:
                       COMPBC
                       COMPB
-SCODEND.MAC      Externals:
+* [[SCODEND.MAC      Externals:
                  Publics:
                       $MEMRY
                       CODEND
-SCLOUT.MAC       Externals:
+* [[SCLOUT.MAC       Externals:
                       LOUT
                  Publics:
                       CLOUT
-SCLINE.MAC       Externals:
+* [[SCLINE.MAC       Externals:
                  Publics:
                       CLINE
-SCIN.MAC         Externals:
+* [[SCIN.MAC         Externals:
                  Publics:
                       CIN
-SCCOUT.MAC       Externals:
+* [[SCCOUT.MAC       Externals:
                       COUT
                  Publics:
                       CCOUT
-SCATH.MAC        Externals:
+* [[SCATH.MAC        Externals:
                  Publics:
                       CATH
-SCAPSTR.MAC      Externals:
+* [[SCAPSTR.MAC      Externals:
                       CAPS
                  Publics:
                       CAPSTR
-SCAPS.MAC        Externals:
+* [[SCAPS.MAC        Externals:
                  Publics:
                       CAPS
-SCAPIN.MAC       Externals:
+* [[SCAPIN.MAC       Externals:
                       CAPS
                       COUT
                       CIN
                  Publics:
                       CAPINE
                       CAPIN
-SBOUT.MAC        Externals:
+* [[SBOUT.MAC        Externals:
                  Publics:
                       BOUT
-SBLINE.MAC       Externals:
+* [[SBLINE.MAC       Externals:
                       CAPS
                  Publics:
                       BLINE
-SBIST.MAC        Externals:
+* [[SBIST.MAC        Externals:
                  Publics:
                       BIST
-SBIOS.MAC        Externals:
+* [[SBIOS.MAC        Externals:
                  Publics:
                       BIOS
-SBIN.MAC         Externals:
+* [[SBIN.MAC         Externals:
                  Publics:
                       BIN
-SBGO2.MAC        Externals:
+* [[SBGO2.MAC        Externals:
                  Publics:
                       BGOTO2
-SBGO1.MAC        Externals:
+* [[SBGO1.MAC        Externals:
                  Publics:
                       BGOTO1
-ЉSBDOS.MAC        Externals:
+* [[SBDOS.MAC        Externals:
                  Publics:
                       BDOS
-SBBLINE.MAC      Externals:
+* [[SBBLINE.MAC      Externals:
                       CAPS
                  Publics:
                       BBLINE
-SARGV.MAC        Externals:
+* [[SARGV.MAC        Externals:
                  Publics:
                       ARGV
-SALLOC.MAC       Externals:
+* [[SALLOC.MAC       Externals:
                       COMPHD
                       CODEND
                  Publics:
                       ALLOC
                       IALLOC
-SAIF2.MAC        Externals:
+* [[SAIF2.MAC        Externals:
                  Publics:
                       AIF2
-SAIF1.MAC        Externals:
+* [[SAIF1.MAC        Externals:
                  Publics:
                       AIF1
-SAGO2.MAC        Externals:
+* [[SAGO2.MAC        Externals:
                  Publics:
                       AGOTO2
-SAGO1.MAC        Externals:
+* [[SAGO1.MAC        Externals:
                  Publics:
                       AGOTO1
-SACAS3.MAC       Externals:
+* [[SACAS3.MAC       Externals:
                  Publics:
                       ACASE3
-SACAS2.MAC       Externals:
+* [[SACAS2.MAC       Externals:
                  Publics:
                       ACASE2
-SACAS1.MAC       Externals:
+* [[SACAS1.MAC       Externals:
                  Publics:
                       ACASE1
-S3FILEIO.MAC     Externals:
+* [[S3FILEIO.MAC     Externals:
                       F$PUT
                       F$GET
                       FO$CLOSE
@@ -864,7 +864,7 @@ S3FILEIO.MAC     Externals:
                       FI3$CLOSE
                       F3$GET
                       FI3$OPEN
-S2FILEIO.MAC     Externals:
+* [[S2FILEIO.MAC     Externals:
                       F$PUT
                       F$GET
                       FO$CLOSE
@@ -878,10 +878,10 @@ S2FILEIO.MAC     Externals:
                       FI2$CLOSE
                       F2$GET
                       FI2$OPEN
-S1FILEIO.MAC     Externals:
+* [[S1FILEIO.MAC     Externals:
                       F$PUT
                       F$GET
-Љ                      FO$CLOSE
+                      FO$CLOSE
                       FI$CLOSE
                       FO$OPEN
                       FI$OPEN
@@ -892,7 +892,7 @@ S1FILEIO.MAC     Externals:
                       FI1$CLOSE
                       F1$GET
                       FI1$OPEN
-S0FILEIO.MAC     Externals:
+* [[S0FILEIO.MAC     Externals:
                       F$PUT
                       F$GET
                       FO$CLOSE
