@@ -65,7 +65,7 @@
                       SA2HC
                  Publics:
                       SHL4HC
-* [[ЉSSFN3]]        Externals:
+* [[SSFN3]]        Externals:
                       SOUT
                  Publics:
                       SFN3
@@ -802,7 +802,7 @@
                  Publics:
                       BIST
 * [[SBIOS]]
-** [[BIOS]]
+** [[SYSLIB:BIOS|BIOS]]
 * [[SBIN]]         Externals:
                  Publics:
                       BIN
