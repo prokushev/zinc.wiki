@@ -4,13 +4,23 @@
 
 .something means the address of something.
 
-     /-----CP/M 2.2
-     | /---CP/M 3.0
-     | | /-MP/M 2.1
-     | | |                              INPUT          RETURNED
-FUNC v v v FUNCTION NAME                PARAMETERS     VALUES
-
-  0  X X X System Reset                 none           none
+{|
+! FUNC
+! CP/M 2.2
+! CP/M 3.0
+! MP/M 2.1
+! FUNCTION NAME
+! INPUT PARAMETERS
+! RETURNED VALUES
+|-
+| 0
+| X
+| X
+| X
+| System Reset
+| none
+| none
+|-
   1  X X X Console Input                none           A = char
   2  X X X Console Output               E = char       none
   3  X X - Auxiliary Input              none           A = char
@@ -137,7 +147,9 @@ FUNC v v v FUNCTION NAME                PARAMETERS     VALUES
 162  - - X Conditional Attach Console   none           A = Err Code
 163  - - X MPM Version Number           none           HL= Version #
 164  - - X Get List Number              none           A = List #
+|}
 
 == Notes ==
 
-Text based on http://www.seasip.info/Cpm/bdosfunc.html
+* Text based on http://www.seasip.info/Cpm/bdosfunc.html
+* ZINC supports CP/M 2 calls for now
