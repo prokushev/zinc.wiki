@@ -1,0 +1,190 @@
+= BIOS =
+== Library ==
+
+[[SYSLIB]] Version 5.0
+
+== Module ==
+
+[[SBIOS]] Version 1.9
+
+== Brief ==
+
+Direct BIOS I/O Routine
+
+== Input ==
+
+A - Function number
+
+== Output ==
+
+Depends on function
+
+== Dependencies ==
+
+None
+
+== Description ==
+
+This routine provides the user with a direct interface into the CP/M BIOS.  It is called with the A Reg containing the BIOS function number. No registers are preserved by this routine.  The contents of HL, DE, and BC are passed to the BIOS unchanged.
+
+{|
+! Name
+! Offset
+! Description
+! CP/M version
+|-
+| BOOT 
+| -3 
+| Cold start routine 
+| 1 
+|-
+| WBOOT 
+| 0 
+| Warm boot - reload command processor 
+| 1 
+|-
+| CONST 
+| 3 
+| Console status 
+| 1 
+|-
+| CONIN 
+| 6 
+| Console input 
+| 1 
+|-
+| CONOUT 
+| 9 
+| Console output 
+| 1 
+|-
+| LIST 
+| 12 
+| Printer output 
+| 1 
+|-
+| PUNCH 
+| 15 
+| Paper tape punch output 
+| 1 
+|-
+| READER 
+| 18 
+| Paper tape reader input 
+| 1 
+|-
+| HOME 
+| 21 
+| Move disc head to track 0 
+| 1 
+|-
+| SELDSK 
+| 24 
+| Select disc drive 
+| 1 
+|-
+| SETTRK 
+| 27 
+| Set track number 
+| 1 
+|-
+| SETSEC 
+| 30 
+| Set sector number 
+| 1 
+|-
+| SETDMA 
+| 33 
+| Set DMA address 
+| 1 
+|-
+| READ 
+| 36 
+| Read a sector 
+| 1 
+|-
+| WRITE 
+| 39 
+| Write a sector 
+| 1 
+|-
+| LISTST 
+| 42 
+| Status of list device 
+| 2 
+|-
+| SECTRAN 
+| 45 
+| Sector translation for skewing 
+| 2 
+|-
+| CONOST 
+| 48 
+| Status of console output 
+| 3 
+|-
+| AUXIST 
+| 51 
+| Status of auxiliary input 
+| 3 
+|-
+| AUXOST 
+| 54 
+| Status of auxiliary output 
+| 3 
+|-
+| DEVTBL 
+| 57 
+| Address of devices table 
+| 3 
+|-
+| DEVINI 
+| 60 
+| Initialise a device 
+| 3 
+|-
+| DRVTBL 
+| 63 
+| Address of discs table 
+| 3 
+|-
+| MULTIO 
+| 66 
+| Read/write multiple sectors 
+| 3 
+|-
+| FLUSH 
+| 69 
+| Flush host buffers 
+| 3 
+|-
+| MOVE 
+| 72 
+| Move a block of memory 
+| 3 
+|-
+| TIME 
+| 75 
+| Real time clock 
+| 3 
+|-
+| SELMEM 
+| 78 
+| Select memory bank 
+| 3 
+|-
+| SETBNK 
+| 81 
+| Select bank for DMA operation 
+| 3 
+|-
+| XMOVE 
+| 84 
+| Preload banks for MOVE 
+| 3 
+|-
+| USERF 
+| 87 
+| System-depedent functions 
+| 3
+|}
