@@ -801,9 +801,8 @@
 * [[SBIST]]        Externals:
                  Publics:
                       BIST
-* [[SBIOS]]        Externals:
-                 Publics:
-                      BIOS
+* [[SBIOS]]
+** [[BIOS]]
 * [[SBIN]]         Externals:
                  Publics:
                       BIN
