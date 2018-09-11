@@ -405,7 +405,7 @@
 * [[SHCAS2]]       Externals:
                  Publics:
                       HCASE2
-* [[ЉSHCAS1]]       Externals:
+* [[SHCAS1]]       Externals:
                  Publics:
                       HCASE1
 * [[SGUA]]         Externals:
