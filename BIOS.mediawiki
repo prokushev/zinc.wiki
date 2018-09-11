@@ -27,7 +27,8 @@ None
 
 This routine provides the user with a direct interface into the CP/M BIOS.  It is called with the A Reg containing the BIOS function number. No registers are preserved by this routine.  The contents of HL, DE, and BC are passed to the BIOS unchanged.
 
-{| BOOT | -3 | Cold start routine | 1 |-
+{|
+| BOOT | -3 | Cold start routine | 1 |-
 | WBOOT | 0 | Warm boot - reload command processor | 1 |-
 | CONST | 3 | Console status | 1 |-
 | CONIN | 6 | Console input | 1 |-
@@ -57,4 +58,5 @@ This routine provides the user with a direct interface into the CP/M BIOS.  It i
 | SELMEM | 78 | Select memory bank | 3 |-
 | SETBNK | 81 | Select bank for DMA operation | 3 |-
 | XMOVE | 84 | Preload banks for MOVE | 3 |-
-| USERF | 87 | System-depedent functions | 3 |}
+| USERF | 87 | System-depedent functions | 3 |
+|}
