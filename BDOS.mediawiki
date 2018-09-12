@@ -805,17 +805,93 @@
 | none
 | A = Console #
 |-
-154  - - X System Data Address          none           HL= Sys Data Addr
-155  - - X Get Date and Time            DE = .TOD      date and time
-156  - - X Return Process Descriptor    none           HL= PD Addr
-157  - - X Abort Specified Process      DE = .ABT PB   A = Err Code
-158  - - X Attach List                  none           none
-159  - - X Detach List                  none           none
-160  - - X Set List                     E = List #     none
-161  - - X Conditional Attach List      none           A = Err Code
-162  - - X Conditional Attach Console   none           A = Err Code
-163  - - X MPM Version Number           none           HL= Version #
-164  - - X Get List Number              none           A = List #
+| 154
+| -
+| -
+| X
+| System Data Address
+| none
+| HL= Sys Data Addr
+|-
+| 155
+| -
+| -
+| X
+| Get Date and Time
+| DE = .TOD
+| date and time
+|-
+| 156
+| -
+| -
+| X
+| Return Process Descriptor
+| none
+| HL= PD Addr
+|-
+| 157
+| -
+| -
+| X
+| Abort Specified Process
+| DE = .ABT PB
+| A = Err Code
+|-
+| 158
+| -
+| -
+| X
+| Attach List
+| none
+| none
+|-
+| 159
+| -
+| -
+| X
+| Detach List
+| none
+| none
+|-
+| 160
+| -
+| -
+| X
+| Set List
+| E = List #
+| none
+|-
+| 161
+| -
+| -
+| X
+| Conditional Attach List
+| none
+| A = Err Code
+|-
+| 162
+| -
+| -
+| X
+| Conditional Attach Console
+| none
+| A = Err Code
+|-
+| 163
+| -
+| -
+| X
+| MPM Version Number
+| none
+| HL= Version #
+|-
+| 164
+| -
+| -
+| X
+| Get List Number
+| none
+| A = List #
 |}
 
 == Notes ==
