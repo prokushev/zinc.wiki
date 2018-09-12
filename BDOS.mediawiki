@@ -557,19 +557,86 @@
 | DE = .Serial field
 | # Serial Number
 |-
-108  - X - Get/Set Program Return Code  DE = 0FFFFH/   HL= Ret Code/
-                                             Code          none
-109  - X - Get/Set Console Mode         DE = 0FFFFH/   HL= Console Mode/
-                                             Mode          none
-110  - X - Get/Set Output Delimiter     DE = 0FFFFH/   A = Output Delim/
-                                        E = Delimiter      none
-111  - X - Print Block                  DE = .CCB      none
-112  - X - List Block                   DE = .CCB      none
-128  - - X Absolute Memory Request      DE = .MD       A = Err Code
-129  - - X Relocatable Memory Request   DE = .MD       A = Err Code
-130  - - X Memory Free                  DE = .MD       none
-131  - - X Poll                         E = Device     none
-132  - - X Flag Wait                    E = Flag       A = Err Code
+|108
+| -
+| X
+| -
+| Get/Set Program Return Code  
+| DE = 0FFFFH/Code
+| HL= Ret Code/none
+|-
+| 109
+| -
+| X
+| -
+| Get/Set Console Mode
+| DE = 0FFFFH/Mode
+| HL= Console Mode/none
+|-                                                       
+| 110
+| -
+| X
+| -
+| Get/Set Output Delimiter
+| DE = 0FFFFH/E = Delimiter
+| A = Output Delim/none
+|-
+| 111
+| -
+| X
+| -
+| Print Block
+| DE = .CCB
+| none
+|-
+| 112
+| -
+| X
+| -
+| List Block
+| DE = .CCB
+| none
+|-
+| 128
+| -
+| -
+| X
+| Absolute Memory Request
+| DE = .MD
+| A = Err Code
+|-
+| 129
+| -
+| -
+| X
+| Relocatable Memory Request
+| DE = .MD
+| A = Err Code
+|-
+| 130
+| -
+| -
+| X
+| Memory Free
+| DE = .MD
+| none
+|-
+| 131
+| -
+| -
+| X
+| Poll
+| E = Device
+| none
+|-
+| 132
+| -
+| -
+| X
+| Flag Wait
+| E = Flag
+| A = Err Code
+|-
 133  - - X Flag Set                     E = Flag       A = Err Code
 134  - - X Make Queue                   DE = .QCB      none
 135  - - X Open Queue                   DE = .UQCB     A = Err Code
