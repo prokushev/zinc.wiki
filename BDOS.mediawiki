@@ -637,27 +637,174 @@
 | E = Flag
 | A = Err Code
 |-
-133  - - X Flag Set                     E = Flag       A = Err Code
-134  - - X Make Queue                   DE = .QCB      none
-135  - - X Open Queue                   DE = .UQCB     A = Err Code
-136  - - X Delete Queue                 DE = .QCB      A = Err Code
-137  - - X Read Queue                   DE = .UQCB     none
-138  - - X Conditional Read Queue       DE = .UQCB     A = Err Code
-139  - - X Write Queue                  DE = .UQCB     none
-140  - - X Conditional Write Queue      DE = .UQCB     A = Err Code
-141  - - X Delay                        DE = # ticks   none
-142  - - X Dispatch                     none           none
-143  - - X Terminate Process            E = Term. Code none
-144  - - X Create Process               DE = .PD       none
-145  - - X Set Priority                 E = Priority   none
-146  - - X Attach Console               none           none
-147  - - X Detach Console               none           none
-148  - - X Set Console                  E = Console    none
-149  - - X Assign Console               DE = .APB      A = Err Code
-150  - - X Send CLI Command             DE = .CLICMD   none
-151  - - X Call Resident Sys Proc       DE = .CPB      HL= result
-152  - X X Parse Filename               DE = .PFCB     see def
-153  - - X Get Console Number           none           A = Console #
+| 133
+| -
+| -
+| X
+| Flag Set
+| E = Flag
+| A = Err Code
+|-
+| 134
+| -
+| -
+| X
+| Make Queue
+| DE = .QCB
+| none
+|-
+| 135
+| -
+| -
+| X
+| Open Queue
+| DE = .UQCB
+| A = Err Code
+|-
+| 136
+| -
+| -
+| X
+| Delete Queue
+| DE = .QCB
+| A = Err Code
+|-
+| 137
+| -
+| -
+| X
+| Read Queue
+| DE = .UQCB
+| none
+|-
+| 138
+| -
+| -
+| X
+| Conditional Read Queue
+| DE = .UQCB
+| A = Err Code
+|-
+| 139
+| -
+| -
+| X
+| Write Queue
+| DE = .UQCB
+| none
+|-
+| 140
+| -
+| -
+| X
+| Conditional Write Queue
+| DE = .UQCB
+| A = Err Code
+|-
+| 141
+| -
+| -
+| X
+| Delay
+| DE = # ticks
+| none
+|-
+| 142
+| -
+| -
+| X
+| Dispatch
+| none
+| none
+|-
+| 143
+| -
+| -
+| X
+| Terminate Process
+| E = Term. Code
+| none
+|-
+| 144
+| -
+| -
+| X
+| Create Process
+| DE = .PD
+| none
+|-
+| 145
+| -
+| -
+| X
+| Set Priority
+| E = Priority
+| none
+|-
+| 146
+| -
+| -
+| X
+| Attach Console
+| none
+| none
+|-
+| 147
+| -
+| -
+| X
+| Detach Console
+| none
+| none
+|-
+| 148
+| -
+| -
+| X
+| Set Console
+| E = Console
+| none
+|-
+| 149
+| -
+| -
+| X
+| Assign Console
+| DE = .APB
+| A = Err Code
+|-
+| 150
+| -
+| -
+| X
+| Send CLI Command
+| DE = .CLICMD
+| none
+|-
+| 151
+| -
+| -
+| X
+| Call Resident Sys Proc
+| DE = .CPB
+| HL= result
+|-
+| 152
+| -
+| X
+| X
+| Parse Filename
+| DE = .PFCB
+| see def
+|-
+| 153
+| -
+| -
+| X
+| Get Console Number
+| none
+| A = Console #
+|-
 154  - - X System Data Address          none           HL= Sys Data Addr
 155  - - X Get Date and Time            DE = .TOD      date and time
 156  - - X Return Process Descriptor    none           HL= PD Addr
