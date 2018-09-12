@@ -373,15 +373,70 @@
 | DE = .FCB
 | A = Err Code
 |-
- 41  - - X Test and Write Record        DE = .FCB      HL= Err Code
- 41  - X - Test and Write Record        DE = .FCB      A = 0FFH
- 42  - X X Lock Record                  DE = .FCB      HL = Err Code
- 43  - X X Unlock Record                DE = .FCB      HL = Err Code
- 44  - X X Set Multi-sector Count       E = # Sectors  A = Return Code
- 45  - X X Set BDOS Error Mode          E = Err Mode   none
- 46  - X X Get Disk Free Space          E = Drive #    Number of Free
-                                                          Sectors
- 47  - X X Chain to Program             E = Chain Flg  none
+| 41
+| -
+| -
+| X
+| Test and Write Record
+| DE = .FCB
+| HL= Err Code
+|-
+| 41
+| -
+| X
+| -
+| Test and Write Record
+| DE = .FCB
+| A = 0FFH
+|-
+| 42
+| -
+| X
+| X
+| Lock Record
+| DE = .FCB
+| HL = Err Code
+|-
+| 43
+| -
+| X
+| X
+| Unlock Record
+| DE = .FCB
+| HL = Err Code
+|-
+| 44
+| -
+| X
+| X
+| Set Multi-sector Count
+| E = # Sectors
+| A = Return Code
+|-
+| 45
+| -
+| X
+| X
+| Set BDOS Error Mode
+| E = Err Mode
+| none
+|-
+| 46
+| -
+| X
+| X
+| Get Disk Free Space
+| E = Drive #
+| Number of Free Sectors
+|-                                                          
+| 47
+| -
+| X
+| X
+| Chain to Program
+| E = Chain Flg
+| none
+|-
  48  - X X Flush Buffers                E = Purge Flg  A = Err Flag
  49  - X - Get/Set System Control       DE = .SCB PB   A = Returned Byte
                          Block                         HL= Returned Word
