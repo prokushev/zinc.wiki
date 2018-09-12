@@ -437,26 +437,126 @@
 | E = Chain Flg
 | none
 |-
- 48  - X X Flush Buffers                E = Purge Flg  A = Err Flag
- 49  - X - Get/Set System Control       DE = .SCB PB   A = Returned Byte
-                         Block                         HL= Returned Word
- 50  - X - Direct Bios Calls            DE = .BIOS PB  BIOS Return
- 59  - X - Load Overlay                 DE = .FCB      A = Err Code
- 60  - X - Call Resident System         DE = .RSX PB   A = Err Code
-                    Extension
- 98  - X - Free Blocks                  none           none
- 99  - X - Truncate File                DE = .FCB      A = Dir Code
-100  - X X Set Directory Label          DE = .FCB      A = Dir Code
-101  - X X Return Directory Label Data  E = Drive      A = Label Data
-102  - X X Read File Date Stamps        DE = .FCB      A = Dir Code
-               and Password Mode
-103  - X X Write File XFCB              DE = .FCB      A = Dir Code
-104  - X X Set Date and Time            DE = .DAT      none
-105  - X X Get Date and Time            DE = .DAT      Date and Time
-                                                       A = seconds
-106  - X X Set Default Password         DE = .Passwrd  none
-107  - X X Return Serial Number         DE = .Serial # Serial Number
-                                             field
+| 48
+| -
+| X
+| X
+| Flush Buffers
+| E = Purge Flg
+| A = Err Flag
+|-
+| 49
+| -
+| X
+| -
+| Get/Set System Control
+| DE = .SCB PB Block
+| A = Returned Byte HL= Returned Word
+|-
+| 50 
+| -
+| X
+| -
+| Direct Bios Calls
+| DE = .BIOS PB
+| BIOS Return
+|-
+| 59
+| -
+| X
+| -
+| Load Overlay
+| DE = .FCB
+| A = Err Code
+|-
+| 60
+| -
+| X
+| -
+| Call Resident System
+| DE = .RSX PB Extension
+| A = Err Code
+|-
+| 98
+| -
+| X
+| -
+| Free Blocks
+| none
+| none
+|-
+| 99
+| -
+| X
+| -
+| Truncate File
+| DE = .FCB
+| A = Dir Code
+|-
+| 100
+| -
+| X
+| X
+| Set Directory Label
+| DE = .FCB
+| A = Dir Code
+|-
+| 101
+| -
+| X
+| X
+| Return Directory Label Data
+| E = Drive
+| A = Label Data
+|-
+| 102
+| -
+| X
+| X
+| Read File Date Stamps
+| DE = .FCB
+| A = Dir Code and Password Mode
+|-
+| 103
+| -
+| X
+| X
+| Write File XFCB
+| DE = .FCB
+| A = Dir Code
+|-
+| 104
+| -
+| X
+| X
+| Set Date and Time
+| DE = .DAT
+| none
+|-
+| 105
+| -
+| X
+| X
+| Get Date and Time
+|  DE = .DAT
+|  Date and Time A = seconds
+|-
+| 106
+| -
+| X
+| X
+| Set Default Password
+| DE = .Passwrd
+| none
+|-
+| 107
+| -
+| X
+| X
+| Return Serial Number
+| DE = .Serial field
+| # Serial Number
+|-
 108  - X - Get/Set Program Return Code  DE = 0FFFFH/   HL= Ret Code/
                                              Code          none
 109  - X - Get/Set Console Mode         DE = 0FFFFH/   HL= Console Mode/
