@@ -9,7 +9,7 @@
 ! CP/M 2.2
 ! CP/M 3.0
 ! MP/M 2.1
-! Function name
+! Description
 ! Input parameters
 ! Return value
 |-
