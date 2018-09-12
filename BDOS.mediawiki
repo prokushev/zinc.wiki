@@ -5,13 +5,13 @@
 .something means the address of something.
 
 {|
-! FUNC
+! Function
 ! CP/M 2.2
 ! CP/M 3.0
 ! MP/M 2.1
-! FUNCTION NAME
-! INPUT PARAMETERS
-! RETURNED VALUES
+! Function name
+! Input parameters
+! Return value
 |-
 | 0
 | X
@@ -293,20 +293,86 @@
 | DE = .FCB
 | A = Dir Code
 |-
- 31  X X X Get Addr (DPB)               none           HL= .DPB
- 32  X X X Set/Get User Code            E = 0FFH/      A = Curr User/
-                                          user number      none
- 33  X X X Read Random                  DE = .FCB      A = Err Code
- 34  X X X Write Random                 DE = .FCB      A = Err Code
- 35  X X X Compute File Size            DE = .FCB      r0, r1, r2
- 36  X X X Set Random Record            DE = .FCB      r0, r1, r2
- 37  X X X Reset Drive                  DE = Drive     A = Err Code
-                                             Vector
- 38  - X X Access Drive                 DE = Drive     none
-                                             Vector
- 39  - X X Free Drive                   DE = Drive     none
-                                             Vector
- 40  X X X Write Random with Zero Fill  DE = .FCB      A = Err Code
+| 31
+| X
+| X
+| X
+| Get Addr (DPB)
+| none
+| HL= .DPB
+|-
+| 32
+| X
+| X
+| X
+| Set/Get User Code
+| E = 0FFH/user number
+| A = Curr User/none
+|-
+| 33
+| X
+| X
+| X
+| Read Random
+| DE = .FCB
+| A = Err Code
+|-
+| 34
+| X
+| X
+| X
+| Write Random
+| DE = .FCB
+| A = Err Code
+|-
+| 35
+| X
+| X
+| X
+| Compute File Size
+| DE = .FCB
+| r0, r1, r2
+|-
+| 36
+| X
+| X
+| X
+| Set Random Record
+| DE = .FCB
+| r0, r1, r2
+|-
+| 37
+| X
+| X
+| X
+| Reset Drive
+| DE = Drive Vector
+| A = Err Code
+|-
+| 38
+| -
+| X
+| X
+| Access Drive
+| DE = Drive Vector
+| none
+|-
+| 39
+| -
+| X
+| X
+| Free Drive
+| DE = Drive Vector
+| none
+|-
+| 40
+| X
+| X
+| X
+| Write Random with Zero Fill
+| DE = .FCB
+| A = Err Code
+|-
  41  - - X Test and Write Record        DE = .FCB      HL= Err Code
  41  - X - Test and Write Record        DE = .FCB      A = 0FFH
  42  - X X Lock Record                  DE = .FCB      HL = Err Code
