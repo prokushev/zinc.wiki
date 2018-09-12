@@ -173,21 +173,126 @@
 | DE = .FCB
 | A = Dir Code
 |-
- 16  X X X Close File                   DE = .FCB      A = Dir Code
- 17  X X X Search for First             DE = .FCB      A = Dir Code
- 18  X X X Search for Next              none           A = Dir Code
- 19  X X X Delete File                  DE = .FCB      A = Dir Code
- 20  X X X Read Sequential              DE = .FCB      A = Err Code
- 21  X X X Write Sequential             DE = .FCB      A = Err Code
- 22  X X X Make File                    DE = .FCB      A = Dir Code
- 23  X X X Rename File                  DE = .FCB      A = Dir Code
- 24  X X X Return Login Vector          none           HL= Login Vector
- 25  X X X Return Current Disk          none           A = Cur Disk #
- 26  X X X Set DMA Address              DE = .DMA      none
- 27  X X X Get Addr (Alloc)             none           HL= .Alloc
- 28  X X X Write Protect Disk           none           none
- 29  X X X Get R/O Vector               none           HL= R/O Vector
- 30  X X X Set File Attributes          DE = .FCB      A = Dir Code
+| 16
+| X
+| X
+| X
+| Close File
+| DE = .FCB
+| A = Dir Code
+|-
+| 17
+| X
+| X
+| X
+| Search for First
+| DE = .FCB
+| A = Dir Code
+|-
+| 18
+| X
+| X
+| X
+| Search for Next
+| none
+| A = Dir Code
+|-
+| 19
+| X
+| X
+| X
+| Delete File
+| DE = .FCB
+| A = Dir Code
+|-
+| 20
+| X
+| X
+| X
+| Read Sequential
+| DE = .FCB
+| A = Err Code
+|-
+| 21
+| X
+| X
+| X
+| Write Sequential
+| DE = .FCB
+| A = Err Code
+|-
+| 22
+| X
+| X
+| X
+| Make File
+| DE = .FCB
+| A = Dir Code
+|-
+| 23
+| X
+| X
+| X
+| Rename File
+| DE = .FCB
+| A = Dir Code
+|-
+| 24
+| X
+| X
+| X
+| Return Login Vector
+| none
+| HL= Login Vector
+|-
+| 25
+| X
+| X
+| X
+| Return Current Disk
+| none
+| A = Cur Disk #
+|-
+| 26
+| X
+| X
+| X
+| Set DMA Address
+| DE = .DMA
+| none
+|-
+| 27
+| X
+| X
+| X
+| Get Addr (Alloc)
+| none
+| HL= .Alloc
+|-
+| 28
+| X
+| X
+| X
+| Write Protect Disk
+| none
+| none
+|-
+| 29
+| X
+| X
+| X
+| Get R/O Vector
+| none
+| HL= R/O Vector
+|-
+| 30
+| X
+| X
+| X
+| Set File Attributes
+| DE = .FCB
+| A = Dir Code
+|-
  31  X X X Get Addr (DPB)               none           HL= .DPB
  32  X X X Set/Get User Code            E = 0FFH/      A = Curr User/
                                           user number      none
