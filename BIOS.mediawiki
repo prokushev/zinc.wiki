@@ -5,63 +5,63 @@ The BIOS is the machine-dependent part of CP/M. In theory, all you need to do is
 The BIOS begins with the following jumps to service routines:
 
 {|
-| [[BIOS:BOOT]]
+| [[BIOS:BOOT|BOOT]]
 | -3
 |Cold start routine
 |-
-| [[BIOS:WBOOT]]
+| [[BIOS:WBOOT|WBOOT]]
 |0
 |Warm boot - reload command processor
 |-
-| [[BIOS:CONST]]
+| [[BIOS:CONST|CONST]]
 |3
 |Console status
 |-
-| [[BIOS:CONIN]]
+| [[BIOS:CONIN|CONIN]]
 |6
 |Console input
 |-
-| [[BIOS:CONOUT]]
+| [[BIOS:CONOUT|CONOUT]]
 |9
 |Console output
 |-
-| [[BIOS:LIST]]
+| [[BIOS:LIST|LIST]]
 |12
 |Printer output
 |-
-| [[BIOS:PUNCH]]
+| [[BIOS:PUNCH|PUNCH]]
 |15
 |Paper tape punch output
 |-
-| [[BIOS:READER]]
+| [[BIOS:READER|READER]]
 |18
 |Paper tape reader input
 |-
-| [[BIOS:HOME]]
+| [[BIOS:HOME|HOME]]
 |21
 |Move disc head to track 0
 |-
-| [[BIOS:SELDSK]]
+| [[BIOS:SELDSK|SELDSK]]
 |24
 |Select disc drive
 |-
-| [[BIOS:SETTRK]]
+| [[BIOS:SETTRK|SETTRK]]
 |27
 |Set track number
 |-
-| [[BIOS:SETSEC]]
+| [[BIOS:SETSEC|SETSEC]]
 |30
 |Set sector number
 |-
-| [[BIOS:SETDMA]]
+| [[BIOS:SETDMA|SETDMA]]
 |33
 |Set DMA address
 |-
-| [[BIOS:READ]]
+| [[BIOS:READ|READ]]
 |36
 |Read a sector
 |-
-| [[BIOS:WRITE]]
+| [[BIOS:WRITE|WRITE]]
 |39
 |Write a sector
 |}
@@ -69,11 +69,11 @@ The BIOS begins with the following jumps to service routines:
 In CP/M 2 and later, the following extra jumps appear:
 
 {|
-| [[BIOS:LISTST]]
+| [[BIOS:LISTST|LISTST]]
 |42
 |Status of list device
 |-
-| [[BIOS:SECTRAN]]
+| [[BIOS:SECTRAN|SECTRAN]]
 |45
 |Sector translation for skewing
 |}
@@ -81,59 +81,59 @@ In CP/M 2 and later, the following extra jumps appear:
 In CP/M 3, a further set of jumps is present:
 
 {|
-| [[BIOS:CONOST]]
+| [[BIOS:CONOST|CONOST]]
 |48
 |Status of console output
 |-
-| [[BIOS:AUXIST]]
+| [[BIOS:AUXIST|AUXIST]]
 |51
 |Status of auxiliary input
 |-
-| [[BIOS:AUXOST]]
+| [[BIOS:AUXOST|AUXOST]]
 |54
 |Status of auxiliary output
 |-
-| [[BIOS:DEVTBL]]
+| [[BIOS:DEVTBL|DEVTBL]]
 |57
 |Address of devices table
 |-
-| [[BIOS:DEVINI]]
+| [[BIOS:DEVINI|DEVINI]]
 |60
 |Initialise a device
 |-
-| [[BIOS:DRVTBL]]
+| [[BIOS:DRVTBL|DRVTBL]]
 |63
 |Address of discs table
 |-
-| [[BIOS:MULTIO]]
+| [[BIOS:MULTIO|MULTIO]]
 |66
 |Read/write multiple sectors
 |-
-| [[BIOS:FLUSH]]
+| [[BIOS:FLUSH|FLUSH]]
 |69
 |Flush host buffers
 |-
-| [[BIOS:MOVE]]
+| [[BIOS:MOVE|MOVE]]
 |72
 |Move a block of memory
 |-
-| [[BIOS:TIME]]
+| [[BIOS:TIME|TIME]]
 |75
 |Real time clock
 |-
-| [[BIOS:SELMEM]]
+| [[BIOS:SELMEM|SELMEM]]
 |78
 |Select memory bank
 |-
-| [[BIOS:SETBNK]]
+| [[BIOS:SETBNK|SETBNK]]
 |81
 |Select bank for DMA operation
 |-
-| [[BIOS:XMOVE]]
+| [[BIOS:XMOVE|XMOVE]]
 |84
 |Preload banks for MOVE
 |-
-| [[BIOS:USERF]]
+| [[BIOS:USERF|USERF]]
 |87
 |System-depedent functions
 |-
