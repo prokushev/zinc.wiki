@@ -2,6 +2,11 @@
 
 The BIOS is the machine-dependent part of CP/M. In theory, all you need to do is change the BIOS and CP/M will work on a different machine.
 
+== Recomendation ==
+
+It is recommended to use SYSLIB [[SYSLIB:BIOS|BIOS]] call for portability across various CP/M systems and BIOSes.
+
+== Jump table ==
 The BIOS begins with the following jumps to service routines:
 
 {|
