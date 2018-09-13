@@ -5,7 +5,7 @@
 
 == Module ==
 
-[[SBIOS]] Version 1.9
+[[SBIOS]] Version 1.0
 
 == Brief ==
 
