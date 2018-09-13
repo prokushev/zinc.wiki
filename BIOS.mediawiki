@@ -103,66 +103,82 @@ In CP/M 2 and later, the following extra jumps appear:
 In CP/M 3, a further set of jumps is present:
 
 {|
+| 17
 | [[BIOS:CONOST|CONOST]]
 |48
 |Status of console output
 |-
+| 18
 | [[BIOS:AUXIST|AUXIST]]
 |51
 |Status of auxiliary input
 |-
+| 19
 | [[BIOS:AUXOST|AUXOST]]
 |54
 |Status of auxiliary output
 |-
+| 20
 | [[BIOS:DEVTBL|DEVTBL]]
 |57
 |Address of devices table
 |-
+| 21
 | [[BIOS:DEVINI|DEVINI]]
 |60
 |Initialise a device
 |-
+| 22
 | [[BIOS:DRVTBL|DRVTBL]]
 |63
 |Address of discs table
 |-
+| 23
 | [[BIOS:MULTIO|MULTIO]]
 |66
 |Read/write multiple sectors
 |-
+| 24
 | [[BIOS:FLUSH|FLUSH]]
 |69
 |Flush host buffers
 |-
+| 25
 | [[BIOS:MOVE|MOVE]]
 |72
 |Move a block of memory
 |-
+| 26
 | [[BIOS:TIME|TIME]]
 |75
 |Real time clock
 |-
+| 27
 | [[BIOS:SELMEM|SELMEM]]
 |78
 |Select memory bank
 |-
+| 28
 | [[BIOS:SETBNK|SETBNK]]
 |81
 |Select bank for DMA operation
 |-
+| 29
 | [[BIOS:XMOVE|XMOVE]]
 |84
 |Preload banks for MOVE
 |-
+| 30
 | [[BIOS:USERF|USERF]]
 |87
 |System-depedent functions
 |-
+| 31
 |RESERV1
 |90
 |Reserved
 |-
+| 32
 |RESERV2
 |93
 |Reserved
