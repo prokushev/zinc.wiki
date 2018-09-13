@@ -1,5 +1,13 @@
 = BOOT =
 
+== Recommendation ==
+
+It is recommended to use SYSLIB [[SYSLIB:BIOS|BIOS]] call for portability across various CP/M systems and BIOSes.
+
+== Function Number ==
+
+0
+
 == Brief ==
 
-This function is completely implementation-dependent and should never be called from user code.
+This function is completely implementation-dependent and should never be called from user code. Under MP/M this call is mostly same as [[BIOS:WBOOT|WBOOT]].
