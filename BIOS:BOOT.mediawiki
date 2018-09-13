@@ -1,0 +1,5 @@
+= BOOT =
+
+== Brief ==
+
+This function is completely implementation-dependent and should never be called from user code.
