@@ -5,63 +5,63 @@ The BIOS is the machine-dependent part of CP/M. In theory, all you need to do is
 The BIOS begins with the following jumps to service routines:
 
 {|
-|BOOT
+| [[BIOS:BOOT]]
 | -3
 |Cold start routine
 |-
-|WBOOT
+| [[BIOS:WBOOT]]
 |0
 |Warm boot - reload command processor
 |-
-|CONST
+| [[BIOS:CONST]]
 |3
 |Console status
 |-
-|CONIN
+| [[BIOS:CONIN]]
 |6
 |Console input
 |-
-|CONOUT
+| [[BIOS:CONOUT]]
 |9
 |Console output
 |-
-|LIST
+| [[BIOS:LIST]]
 |12
 |Printer output
 |-
-|PUNCH
+| [[BIOS:PUNCH]]
 |15
 |Paper tape punch output
 |-
-|READER
+| [[BIOS:READER]]
 |18
 |Paper tape reader input
 |-
-|HOME
+| [[BIOS:HOME]]
 |21
 |Move disc head to track 0
 |-
-|SELDSK
+| [[BIOS:SELDSK]]
 |24
 |Select disc drive
 |-
-|SETTRK
+| [[BIOS:SETTRK]]
 |27
 |Set track number
 |-
-|SETSEC
+| [[BIOS:SETSEC]]
 |30
 |Set sector number
 |-
-|SETDMA
+| [[BIOS:SETDMA]]
 |33
 |Set DMA address
 |-
-|READ
+| [[BIOS:READ]]
 |36
 |Read a sector
 |-
-|WRITE
+| [[BIOS:WRITE]]
 |39
 |Write a sector
 |}
@@ -69,11 +69,11 @@ The BIOS begins with the following jumps to service routines:
 In CP/M 2 and later, the following extra jumps appear:
 
 {|
-|LISTST
+| [[BIOS:LISTST]]
 |42
 |Status of list device
 |-
-|SECTRAN
+| [[BIOS:SECTRAN]]
 |45
 |Sector translation for skewing
 |}
@@ -81,59 +81,59 @@ In CP/M 2 and later, the following extra jumps appear:
 In CP/M 3, a further set of jumps is present:
 
 {|
-|CONOST
+| [[BIOS:CONOST]]
 |48
 |Status of console output
 |-
-|AUXIST
+| [[BIOS:AUXIST]]
 |51
 |Status of auxiliary input
 |-
-|AUXOST
+| [[BIOS:AUXOST]]
 |54
 |Status of auxiliary output
 |-
-|DEVTBL
+| [[BIOS:DEVTBL]]
 |57
 |Address of devices table
 |-
-|DEVINI
+| [[BIOS:DEVINI]]
 |60
 |Initialise a device
 |-
-|DRVTBL
+| [[BIOS:DRVTBL]]
 |63
 |Address of discs table
 |-
-|MULTIO
+| [[BIOS:MULTIO]]
 |66
 |Read/write multiple sectors
 |-
-|FLUSH
+| [[BIOS:FLUSH]]
 |69
 |Flush host buffers
 |-
-|MOVE
+| [[BIOS:MOVE]]
 |72
 |Move a block of memory
 |-
-|TIME
+| [[BIOS:TIME]]
 |75
 |Real time clock
 |-
-|SELMEM
+| [[BIOS:SELMEM]]
 |78
 |Select memory bank
 |-
-|SETBNK
+| [[BIOS:SETBNK]]
 |81
 |Select bank for DMA operation
 |-
-|XMOVE
+| [[BIOS:XMOVE]]
 |84
 |Preload banks for MOVE
 |-
-|USERF
+| [[BIOS:USERF]]
 |87
 |System-depedent functions
 |-
