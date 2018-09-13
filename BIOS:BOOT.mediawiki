@@ -10,7 +10,7 @@ It is recommended to use SYSLIB [[SYSLIB:BIOS|BIOS]] call for portability across
 
 == Brief ==
 
-This function is completely implementation-dependent and should never be called from user code. Under MP/M this call is mostly same as [[BIOS:WBOOT|WBOOT]].
+Cold system start
 
 == Input ==
 
@@ -19,3 +19,7 @@ None
 == Output ==
 
 Never returns
+
+== Description ==
+
+This function is completely implementation-dependent and should never be called from user code. Under MP/M this call is mostly same as [[BIOS:WBOOT|WBOOT]].
