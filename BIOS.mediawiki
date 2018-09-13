@@ -10,62 +10,77 @@ It is recommended to use SYSLIB [[SYSLIB:BIOS|BIOS]] call for portability across
 The BIOS begins with the following jumps to service routines:
 
 {|
+| 0
 | [[BIOS:BOOT|BOOT]]
 | -3
 |Cold start routine
 |-
+| 1
 | [[BIOS:WBOOT|WBOOT]]
 |0
 |Warm boot - reload command processor
 |-
+| 2
 | [[BIOS:CONST|CONST]]
 |3
 |Console status
 |-
+| 3
 | [[BIOS:CONIN|CONIN]]
 |6
 |Console input
 |-
+| 4
 | [[BIOS:CONOUT|CONOUT]]
 |9
 |Console output
 |-
+| 5
 | [[BIOS:LIST|LIST]]
 |12
 |Printer output
 |-
+| 6
 | [[BIOS:PUNCH|PUNCH]]
 |15
 |Paper tape punch output
 |-
+| 7
 | [[BIOS:READER|READER]]
 |18
 |Paper tape reader input
 |-
+| 8
 | [[BIOS:HOME|HOME]]
 |21
 |Move disc head to track 0
 |-
+| 9
 | [[BIOS:SELDSK|SELDSK]]
 |24
 |Select disc drive
 |-
+| 10
 | [[BIOS:SETTRK|SETTRK]]
 |27
 |Set track number
 |-
+| 11
 | [[BIOS:SETSEC|SETSEC]]
 |30
 |Set sector number
 |-
+| 12
 | [[BIOS:SETDMA|SETDMA]]
 |33
 |Set DMA address
 |-
+| 13
 | [[BIOS:READ|READ]]
 |36
 |Read a sector
 |-
+| 14
 | [[BIOS:WRITE|WRITE]]
 |39
 |Write a sector
@@ -74,10 +89,12 @@ The BIOS begins with the following jumps to service routines:
 In CP/M 2 and later, the following extra jumps appear:
 
 {|
+| 15
 | [[BIOS:LISTST|LISTST]]
 |42
 |Status of list device
 |-
+| 16
 | [[BIOS:SECTRAN|SECTRAN]]
 |45
 |Sector translation for skewing
