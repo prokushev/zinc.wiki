@@ -24,90 +24,171 @@ The BIOS begins with the following jumps to service routines:
 | [[BIOS:BOOT|BOOT]]
 | -3
 |Cold start routine
+| X
+| X
+| X
+| X
+| X
 |-
 | 1
 | [[BIOS:WBOOT|WBOOT]]
 |0
 |Warm boot - reload command processor
+| X
+| X
+| X
+| X
+| X
 |-
 | 2
 | [[BIOS:CONST|CONST]]
 |3
 |Console status
+| X
+| X
+| X
+| X
+| X
 |-
 | 3
 | [[BIOS:CONIN|CONIN]]
 |6
 |Console input
+| X
+| X
+| X
+| X
+| X
 |-
 | 4
 | [[BIOS:CONOUT|CONOUT]]
 |9
 |Console output
+| X
+| X
+| X
+| X
+| X
 |-
 | 5
 | [[BIOS:LIST|LIST]]
 |12
 |Printer output
+| X
+| X
+| X
+| X
+| X
 |-
 | 6
 | [[BIOS:PUNCH|PUNCH]]
 |15
 |Paper tape punch output
+| X
+| X
+| X
+| X
+| X
 |-
 | 7
 | [[BIOS:READER|READER]]
 |18
 |Paper tape reader input
+| X
+| X
+| X
+| X
+| X
 |-
 | 8
 | [[BIOS:HOME|HOME]]
 |21
 |Move disc head to track 0
+| X
+| X
+| X
+| X
+| X
 |-
 | 9
 | [[BIOS:SELDSK|SELDSK]]
 |24
 |Select disc drive
+| X
+| X
+| X
+| X
+| X
 |-
 | 10
 | [[BIOS:SETTRK|SETTRK]]
 |27
 |Set track number
+| X
+| X
+| X
+| X
+| X
 |-
 | 11
 | [[BIOS:SETSEC|SETSEC]]
 |30
 |Set sector number
+| X
+| X
+| X
+| X
+| X
 |-
 | 12
 | [[BIOS:SETDMA|SETDMA]]
 |33
 |Set DMA address
+| X
+| X
+| X
+| X
+| X
 |-
 | 13
 | [[BIOS:READ|READ]]
 |36
 |Read a sector
+| X
+| X
+| X
+| X
+| X
 |-
 | 14
 | [[BIOS:WRITE|WRITE]]
 |39
 |Write a sector
-|}
-
-In CP/M 2 and later, the following extra jumps appear:
-
-{|
+| X
+| X
+| X
+| X
+| X
+|-
 | 15
 | [[BIOS:LISTST|LISTST]]
 |42
 |Status of list device
+|
+| X
+| X
+| X
+| X
 |-
 | 16
 | [[BIOS:SECTRAN|SECTRAN]]
 |45
 |Sector translation for skewing
+|
+| X
+| X
+| X
+| X
 |}
 
 In CP/M 3, a further set of jumps is present:
