@@ -94,3 +94,7 @@ BIAS is a bias of ZINC system in RAM
 | 0000H
 | 0000H
 |}
+
+== Banking ==
+
+If hardware system supports MMU then it is possible to use CP/M 3 compatible banking.
