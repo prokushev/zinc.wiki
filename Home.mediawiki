@@ -1,4 +1,9 @@
 = ZINC =
+== General information ==
+
+* [[CPUs requirements]]
+* [[Memory map]]
+
 == API ==
 * [[BIOS]]
 * [[BDOS]]
