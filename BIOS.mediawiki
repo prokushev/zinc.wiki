@@ -10,10 +10,10 @@ It is recommended to use SYSLIB [[SYSLIB:BIOS|BIOS]] call for portability across
 The BIOS begins with the following jumps to service routines:
 
 {|
-! Number
+! No
 ! Name
-! Offsett
-! Description
+! Offset
+! Desc
 ! CP/M 1 BIOS
 ! CP/M 2 BIOS
 ! B/P BIOS
