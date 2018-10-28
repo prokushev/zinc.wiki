@@ -25,12 +25,13 @@ BIAS is a bias of ZINC system in RAM
 ! 64K
 |-
 | Top of memory
-| 57FFH
-| 67FFH
-| 87FFH
-| A7FFH
-| C7FFH
-| FFFFH
+| 4FFFH
+| 5FFFH
+| 7FFFH
+| 9FFFH
+| BFFFH
+| CFFFH
+| F7FFH
 | FFFFH
 |-
 | BIOS
