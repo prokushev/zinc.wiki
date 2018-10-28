@@ -10,6 +10,16 @@ It is recommended to use SYSLIB [[SYSLIB:BIOS|BIOS]] call for portability across
 The BIOS begins with the following jumps to service routines:
 
 {|
+! Number
+! Name
+! Offsett
+! Description
+! CP/M 1 BIOS
+! CP/M 2 BIOS
+! B/P BIOS
+! CP/M 3 BIOS
+! MP/M II XIOS
+|-
 | 0
 | [[BIOS:BOOT|BOOT]]
 | -3
@@ -171,7 +181,7 @@ In CP/M 3, a further set of jumps is present:
 | 30
 | [[BIOS:USERF|USERF]]
 |87
-|System-depedent functions
+|System-dependent functions
 |-
 | 31
 |RESERV1
@@ -186,5 +196,3 @@ In CP/M 3, a further set of jumps is present:
 
 == Notes ==
 
-* MP/M XIOS is compatable up to SECTRAN entry.
-* ZINC supports at least CP/M 2 compatable calls.
