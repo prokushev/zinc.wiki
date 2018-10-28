@@ -1,0 +1,80 @@
+== Memory map ==
+
+ZINC comes in different memory sizes support:
+
+* 20K
+* 24K
+* 32K
+* 40K
+* 48K
+* 56K
+* 62K
+* 64K
+
+BIAS is a bias of ZINC system in RAM
+
+{|
+! Component
+! 20K
+! 24K
+! 32K
+! 40K
+! 48K
+! 56K
+! 62K
+! 64K
+|-
+| Memory size
+| 5800H
+| 6800H
+| 8800H
+| A800H
+|-
+| BIOS
+| 4A00H
+| 5A00H
+| 7A00H
+| 9A00H
+|-
+| BDOS
+| 3C00H
+| 4C00H
+| 6C00H
+| 8C00H
+|-
+| CCP
+| 3400H
+| 4400H
+| 6400H
+| 8400H
+|-
+| BIAS
+| 0000H
+| 1000H
+| 3000H
+| 5000H
+| 7000H
+| 9000H
+| A800H
+| B000H
+|-
+| TPA
+| 0100H
+| 0100H
+| 0100H
+| 0100H
+| 0100H
+| 0100H
+| 0100H
+| 0100H
+|-
+| Zero page
+| 0000H
+| 0000H
+| 0000H
+| 0000H
+| 0000H
+| 0000H
+| 0000H
+| 0000H
+|}
