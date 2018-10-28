@@ -24,29 +24,44 @@ BIAS is a bias of ZINC system in RAM
 ! 62K
 ! 64K
 |-
-| Memory size
-| 5800H
-| 6800H
-| 8800H
-| A800H
+| Top of memory
+| 57FFH
+| 67FFH
+| 87FFH
+| A7FFH
+| C7FFH
+| FFFFH
+| FFFFH
 |-
 | BIOS
 | 4A00H
 | 5A00H
 | 7A00H
 | 9A00H
+| BA00H
+| DA00H
+| F200H
+| FA00H
 |-
 | BDOS
 | 3C00H
 | 4C00H
 | 6C00H
 | 8C00H
+| AC00H
+| CC00H
+| E400H
+| EC00H
 |-
 | CCP
 | 3400H
 | 4400H
 | 6400H
 | 8400H
+| A400H
+| C400H
+| DC00H
+| E400H
 |-
 | BIAS
 | 0000H
