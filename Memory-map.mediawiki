@@ -98,3 +98,7 @@ BIAS is a bias of ZINC system in RAM
 == Banking ==
 
 If hardware system supports MMU then it is possible to use CP/M 3 compatible banking.
+
+== Personal edition version ==
+
+Same hardware uses low addresses for ROM. For example - ZX Spectrum 48K. ZINC can be compiled for such memory
