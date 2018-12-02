@@ -21,7 +21,7 @@ The BIOS begins with the following jumps to service routines:
 ! MP/M II XIOS
 |-
 | 0
-| [[BIOS:BOOT|BOOT]]
+| [[BIOS BOOT|BOOT]]
 | -3
 |Cold start routine
 | X
