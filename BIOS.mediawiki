@@ -16,6 +16,7 @@ The BIOS begins with the following jumps to service routines:
 ! Desc
 ! CP/M 1 BIOS
 ! CP/M 2 BIOS
+! ATM 2 BIOS
 ! B/P BIOS
 ! CP/M 3 BIOS
 ! MP/M II XIOS
@@ -29,9 +30,10 @@ The BIOS begins with the following jumps to service routines:
 | X
 | X
 | X
+| X
 |-
 | 1
-| [[BIOS:WBOOT|WBOOT]]
+| [[BIOS WBOOT|WBOOT]]
 |0
 |Warm boot - reload command processor
 | X
@@ -39,9 +41,10 @@ The BIOS begins with the following jumps to service routines:
 | X
 | X
 | X
+| X
 |-
 | 2
-| [[BIOS:CONST|CONST]]
+| [[BIOS CONST|CONST]]
 |3
 |Console status
 | X
@@ -49,9 +52,10 @@ The BIOS begins with the following jumps to service routines:
 | X
 | X
 | X
+| X
 |-
 | 3
-| [[BIOS:CONIN|CONIN]]
+| [[BIOS CONIN|CONIN]]
 |6
 |Console input
 | X
@@ -59,9 +63,10 @@ The BIOS begins with the following jumps to service routines:
 | X
 | X
 | X
+| X
 |-
 | 4
-| [[BIOS:CONOUT|CONOUT]]
+| [[BIOS CONOUT|CONOUT]]
 |9
 |Console output
 | X
@@ -69,9 +74,10 @@ The BIOS begins with the following jumps to service routines:
 | X
 | X
 | X
+| X
 |-
 | 5
-| [[BIOS:LIST|LIST]]
+| [[BIOS LIST|LIST]]
 |12
 |Printer output
 | X
@@ -79,9 +85,10 @@ The BIOS begins with the following jumps to service routines:
 | X
 | X
 | X
+| X
 |-
 | 6
-| [[BIOS:PUNCH|PUNCH]]
+| [[BIOS PUNCH|PUNCH]]
 |15
 |Paper tape punch output
 | X
@@ -89,9 +96,10 @@ The BIOS begins with the following jumps to service routines:
 | X
 | X
 | X
+| X
 |-
 | 7
-| [[BIOS:READER|READER]]
+| [[BIOS READER|READER]]
 |18
 |Paper tape reader input
 | X
@@ -99,9 +107,10 @@ The BIOS begins with the following jumps to service routines:
 | X
 | X
 | X
+| X
 |-
 | 8
-| [[BIOS:HOME|HOME]]
+| [[BIOS HOME|HOME]]
 |21
 |Move disc head to track 0
 | X
@@ -109,9 +118,10 @@ The BIOS begins with the following jumps to service routines:
 | X
 | X
 | X
+| X
 |-
 | 9
-| [[BIOS:SELDSK|SELDSK]]
+| [[BIOS SELDSK|SELDSK]]
 |24
 |Select disc drive
 | X
@@ -119,9 +129,10 @@ The BIOS begins with the following jumps to service routines:
 | X
 | X
 | X
+| X
 |-
 | 10
-| [[BIOS:SETTRK|SETTRK]]
+| [[BIOS SETTRK|SETTRK]]
 |27
 |Set track number
 | X
@@ -129,9 +140,10 @@ The BIOS begins with the following jumps to service routines:
 | X
 | X
 | X
+| X
 |-
 | 11
-| [[BIOS:SETSEC|SETSEC]]
+| [[BIOS SETSEC|SETSEC]]
 |30
 |Set sector number
 | X
@@ -139,9 +151,10 @@ The BIOS begins with the following jumps to service routines:
 | X
 | X
 | X
+| X
 |-
 | 12
-| [[BIOS:SETDMA|SETDMA]]
+| [[BIOS SETDMA|SETDMA]]
 |33
 |Set DMA address
 | X
@@ -149,9 +162,10 @@ The BIOS begins with the following jumps to service routines:
 | X
 | X
 | X
+| X
 |-
 | 13
-| [[BIOS:READ|READ]]
+| [[BIOS READ|READ]]
 |36
 |Read a sector
 | X
@@ -159,9 +173,10 @@ The BIOS begins with the following jumps to service routines:
 | X
 | X
 | X
+| X
 |-
 | 14
-| [[BIOS:WRITE|WRITE]]
+| [[BIOS WRITE|WRITE]]
 |39
 |Write a sector
 | X
@@ -169,9 +184,10 @@ The BIOS begins with the following jumps to service routines:
 | X
 | X
 | X
+| X
 |-
 | 15
-| [[BIOS:LISTST|LISTST]]
+| [[BIOS LISTST|LISTST]]
 |42
 |Status of list device
 |
@@ -179,12 +195,14 @@ The BIOS begins with the following jumps to service routines:
 | X
 | X
 | X
+| X
 |-
 | 16
-| [[BIOS:SECTRAN|SECTRAN]]
+| [[BIOS SECTRAN|SECTRAN]]
 |45
 |Sector translation for skewing
 |
+| X
 | X
 | X
 | X
@@ -194,6 +212,7 @@ The BIOS begins with the following jumps to service routines:
 | [[BIOS:CONOST|CONOST]]
 |48
 |Status of console output
+|
 |
 |
 |
@@ -207,6 +226,7 @@ The BIOS begins with the following jumps to service routines:
 |
 |
 |
+|
 | X
 |
 |-
@@ -217,13 +237,15 @@ The BIOS begins with the following jumps to service routines:
 |
 |
 |
+|
 | X
 |
 |-
 | 20
-| [[BIOS:DEVTBL|DEVTBL]]
+| [[BIOS DEVTBL|DEVTBL]]
 |57
 |Address of devices table
+|
 |
 |
 |
@@ -231,9 +253,10 @@ The BIOS begins with the following jumps to service routines:
 |
 |-
 | 21
-| [[BIOS:DEVINI|DEVINI]]
+| [[BIOS DEVINI|DEVINI]]
 |60
 |Initialise a device
+|
 |
 |
 |
@@ -241,9 +264,10 @@ The BIOS begins with the following jumps to service routines:
 |
 |-
 | 22
-| [[BIOS:DRVTBL|DRVTBL]]
+| [[BIOS DRVTBL|DRVTBL]]
 |63
 |Address of discs table
+|
 |
 |
 |
@@ -251,9 +275,10 @@ The BIOS begins with the following jumps to service routines:
 |
 |-
 | 23
-| [[BIOS:MULTIO|MULTIO]]
+| [[BIOS MULTIO|MULTIO]]
 |66
 |Read/write multiple sectors
+|
 |
 |
 |
@@ -261,9 +286,10 @@ The BIOS begins with the following jumps to service routines:
 |
 |-
 | 24
-| [[BIOS:FLUSH|FLUSH]]
+| [[BIOS FLUSH|FLUSH]]
 |69
 |Flush host buffers
+|
 |
 |
 |
@@ -271,9 +297,10 @@ The BIOS begins with the following jumps to service routines:
 |
 |-
 | 25
-| [[BIOS:MOVE|MOVE]]
+| [[BIOS MOVE|MOVE]]
 |72
 |Move a block of memory
+|
 |
 |
 |
@@ -281,9 +308,10 @@ The BIOS begins with the following jumps to service routines:
 |
 |-
 | 26
-| [[BIOS:TIME|TIME]]
+| [[BIOS TIME|TIME]]
 |75
 |Real time clock
+|
 |
 |
 |
@@ -291,9 +319,10 @@ The BIOS begins with the following jumps to service routines:
 |
 |-
 | 27
-| [[BIOS:SELMEM|SELMEM]]
+| [[BIOS SELMEM|SELMEM]]
 |78
 |Select memory bank
+|
 |
 |
 |
@@ -301,9 +330,10 @@ The BIOS begins with the following jumps to service routines:
 |
 |-
 | 28
-| [[BIOS:SETBNK|SETBNK]]
+| [[BIOS SETBNK|SETBNK]]
 |81
 |Select bank for DMA operation
+|
 |
 |
 |
@@ -311,9 +341,10 @@ The BIOS begins with the following jumps to service routines:
 |
 |-
 | 29
-| [[BIOS:XMOVE|XMOVE]]
+| [[BIOS XMOVE|XMOVE]]
 |84
 |Preload banks for MOVE
+|
 |
 |
 |
@@ -321,9 +352,10 @@ The BIOS begins with the following jumps to service routines:
 |
 |-
 | 30
-| [[BIOS:USERF|USERF]]
+| [[BIOS USERF|USERF]]
 |87
 |System-dependent functions
+|
 |
 |
 |
@@ -337,6 +369,7 @@ The BIOS begins with the following jumps to service routines:
 |
 |
 |
+|
 | X
 |
 |-
@@ -344,6 +377,7 @@ The BIOS begins with the following jumps to service routines:
 |RESERV2
 |93
 |Reserved
+|
 |
 |
 |
