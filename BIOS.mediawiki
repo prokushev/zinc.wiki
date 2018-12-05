@@ -4,7 +4,7 @@ The BIOS is the machine-dependent part of CP/M. In theory, all you need to do is
 
 == Recommendation ==
 
-It is recommended to use SYSLIB [[SYSLIB:BIOS|BIOS]] call for portability across various CP/M systems and BIOSes.
+It is recommended to use SYSLIB [[SYSLIB BIOS|BIOS]] call for portability across various CP/M systems and BIOSes.
 
 == Jump table ==
 The BIOS begins with the following jumps to service routines:
@@ -189,90 +189,166 @@ The BIOS begins with the following jumps to service routines:
 | X
 | X
 | X
-|}
-
-In CP/M 3, a further set of jumps is present:
-
-{|
+|-
 | 17
 | [[BIOS:CONOST|CONOST]]
 |48
 |Status of console output
+|
+|
+|
+| X
+|
 |-
 | 18
-| [[BIOS:AUXIST|AUXIST]]
+| [[BIOS AUXIST|AUXIST]]
 |51
 |Status of auxiliary input
+|
+|
+|
+| X
+|
 |-
 | 19
 | [[BIOS:AUXOST|AUXOST]]
 |54
 |Status of auxiliary output
+|
+|
+|
+| X
+|
 |-
 | 20
 | [[BIOS:DEVTBL|DEVTBL]]
 |57
 |Address of devices table
+|
+|
+|
+| X
+|
 |-
 | 21
 | [[BIOS:DEVINI|DEVINI]]
 |60
 |Initialise a device
+|
+|
+|
+| X
+|
 |-
 | 22
 | [[BIOS:DRVTBL|DRVTBL]]
 |63
 |Address of discs table
+|
+|
+|
+| X
+|
 |-
 | 23
 | [[BIOS:MULTIO|MULTIO]]
 |66
 |Read/write multiple sectors
+|
+|
+|
+| X
+|
 |-
 | 24
 | [[BIOS:FLUSH|FLUSH]]
 |69
 |Flush host buffers
+|
+|
+|
+| X
+|
 |-
 | 25
 | [[BIOS:MOVE|MOVE]]
 |72
 |Move a block of memory
+|
+|
+|
+| X
+|
 |-
 | 26
 | [[BIOS:TIME|TIME]]
 |75
 |Real time clock
+|
+|
+|
+| X
+|
 |-
 | 27
 | [[BIOS:SELMEM|SELMEM]]
 |78
 |Select memory bank
+|
+|
+|
+| X
+|
 |-
 | 28
 | [[BIOS:SETBNK|SETBNK]]
 |81
 |Select bank for DMA operation
+|
+|
+|
+| X
+|
 |-
 | 29
 | [[BIOS:XMOVE|XMOVE]]
 |84
 |Preload banks for MOVE
+|
+|
+|
+| X
+|
 |-
 | 30
 | [[BIOS:USERF|USERF]]
 |87
 |System-dependent functions
+|
+|
+|
+| X
+|
 |-
 | 31
 |RESERV1
 |90
 |Reserved
+|
+|
+|
+| X
+|
 |-
 | 32
 |RESERV2
 |93
 |Reserved
+|
+|
+|
+| X
+|
 |}
 
 == Notes ==
