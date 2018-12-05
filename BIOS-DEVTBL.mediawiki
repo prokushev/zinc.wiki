@@ -1,0 +1,23 @@
+= DEVTBL =
+
+== Recommendation ==
+
+It is recommended to use SYSLIB [[SYSLIB BIOS|BIOS]] call for portability across various CP/M systems and BIOSes.
+
+== Function Number ==
+
+
+
+== Brief ==
+
+
+
+== Input ==
+
+
+
+== Output ==
+
+
+
+== Description ==
