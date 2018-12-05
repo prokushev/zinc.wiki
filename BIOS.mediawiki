@@ -209,7 +209,7 @@ The BIOS begins with the following jumps to service routines:
 | X
 |-
 | 17
-| [[BIOS:CONOST|CONOST]]
+| [[BIOS CONOST|CONOST]]
 |48
 |Status of console output
 |
@@ -231,7 +231,7 @@ The BIOS begins with the following jumps to service routines:
 |
 |-
 | 19
-| [[BIOS:AUXOST|AUXOST]]
+| [[BIOS AUXOST|AUXOST]]
 |54
 |Status of auxiliary output
 |
