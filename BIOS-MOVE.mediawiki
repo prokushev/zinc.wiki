@@ -21,3 +21,7 @@ It is recommended to use SYSLIB [[SYSLIB BIOS|BIOS]] call for portability across
 
 
 == Description ==
+
+== Notes ==
+
+B/P BIOS swaps DE and HL registers on input. Use [[CPM3LIB]]
