@@ -2,7 +2,7 @@
 
 == Recommendation ==
 
-It is recommended to use SYSLIB [[SYSLIB:BIOS|BIOS]] call for portability across various CP/M systems and BIOSes.
+It is recommended to use SYSLIB [[SYSLIB BIOS|BIOS]] call for portability across various CP/M systems and BIOSes.
 
 == Function Number ==
 
@@ -22,4 +22,4 @@ Never returns
 
 == Description ==
 
-Terminate program and return to CCP. WBOOT entry point also to address 0H, so you can use RST 0 or JMP 0.
+Terminate program and return to CCP. WBOOT entry point also at address 0H, so you can use RST 0 or JP 0.
