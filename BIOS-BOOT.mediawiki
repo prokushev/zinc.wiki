@@ -2,7 +2,7 @@
 
 == Recommendation ==
 
-It is recommended to use SYSLIB [[SYSLIB:BIOS|BIOS]] call for portability across various CP/M systems and BIOSes.
+It is recommended to use SYSLIB [[SYSLIB BIOS|BIOS]] call for portability across various CP/M systems and BIOSes.
 
 == Function Number ==
 
@@ -22,4 +22,4 @@ Never returns
 
 == Description ==
 
-This function is completely implementation-dependent and should never be called from user code. Under MP/M this call is mostly same as [[BIOS:WBOOT|WBOOT]].
+This function is completely implementation-dependent and should never be called from user code. Under MP/M this call is mostly same as [[BIOS WBOOT|WBOOT]].
