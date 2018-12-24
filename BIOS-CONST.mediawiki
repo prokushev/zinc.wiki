@@ -10,7 +10,7 @@ It is recommended to use SYSLIB [[SYSLIB BIOS|BIOS]] call for portability across
 
 == Brief ==
 
-Wait until the keyboard is ready to provide a character, and return it in A. 
+Returns its status in A; 0 if no character is ready, 0FFh if one is.
 
 == Input ==
 
@@ -18,8 +18,9 @@ None
 
 == Output ==
 
-A - character
+A - console status
 
 == Description ==
 
-Wait until the keyboard is ready to provide a character, read character and return it in register A. 
+Returns its status in A; 0 if no character is ready, 0FFh if one is.
+
